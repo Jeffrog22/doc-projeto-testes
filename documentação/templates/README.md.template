@@ -1,0 +1,28 @@
+# {{NOME}}
+
+{{DESCRICAO}}
+
+Versão de referência — {{VERSAO_INICIAL}}
+Repositório — {{REPO}}
+
+## Primeiros passos
+
+- Informe os requisitos e versões compatíveis.
+- Descreva como preparar o ambiente e executar a primeira tarefa.
+- Dê um exemplo de entrada e do resultado esperado.
+
+## Configuração
+
+Liste apenas opções utilizadas, valores padrão e exemplos fictícios. Mantenha credenciais fora do repositório.
+
+## Verificação
+
+Documente como reproduzir os testes ou a validação manual e reconhecer o resultado esperado.
+
+## Distribuição e suporte
+
+Descreva como obter uma versão, resolver problemas frequentes e pedir ajuda. Informe a licença quando definida.
+
+## Documentação
+
+Consulte [DEVELOPMENT.md](DEVELOPMENT.md) para contribuir e [CHANGELOG.md](CHANGELOG.md) para acompanhar mudanças.

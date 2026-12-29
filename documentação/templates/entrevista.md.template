@@ -1,0 +1,20 @@
+<!-- prd-interview:v2 -->
+## Protocolo de decisões pendentes
+
+Perfil da entrevista: **{{PERFIL}}**. Consulte as preferências em `.opencode/skills/prd-interview/references/user-profiles.md`.
+
+Preferências adicionais: {{PREFERENCIAS}}
+
+Ao iniciar o Plan, ler o PRD ou retomar uma sessão, consulte as configurações, o PRD, as decisões anteriores e a conversa.
+Reutilize respostas válidas para o mesmo escopo. Resolva detalhes técnicos reversíveis delegados conforme as convenções locais e reavalie a fila.
+Se não houver pendências, continue o planejamento.
+Se houver lacuna ou aprovação pendente que afete a próxima etapa, carregue a skill `prd-interview`
+(ou leia `.opencode/skills/prd-interview/SKILL.md`) antes de avançar.
+Apresente opções acessíveis com exemplos, consequências e uma recomendação fundamentada quando possível.
+Use `question` para fazer uma pergunta por vez e aguarde. Se indisponível, pergunte no chat e encerre o turno.
+Não substitua a pergunta por um plano ou uma atualização da documentação.
+Silêncio não aprova nada. Respostas à entrevista não acionam o fluxo de commit e push.
+Use `update-docs` para preservar cada resposta explícita. No Plan, devolva o resumo no chat sem editar arquivos.
+Com escrita autorizada, registre uma vez no registro de decisões adotado, no PRD ou, na ausência de ambos, em AGENTS.md.
+Reavalie a próxima dependência após cada resposta. Nunca declare commit, tag ou envio que não ocorreu.
+<!-- /prd-interview -->

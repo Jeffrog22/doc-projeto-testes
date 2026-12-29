@@ -1,0 +1,64 @@
+
+# Development Guidelines - {{NOME}}
+
+Este documento estabelece as convenções de versionamento, commits e a rotina obrigatória de documentação para o projeto.
+
+## 1. Versionamento Semântico (SemVer)
+
+O projeto segue o padrão **SemVer 2.0.0**:
+
+- **MAJOR (vX.0.0):** Mudanças incompatíveis na API ou no banco de dados (breaking changes).
+- **MINOR (v0.X.0):** Adição de funcionalidades retrocompatíveis (novas features).
+- **PATCH (v0.0.X):** Correções de bugs e pequenas melhorias (bug fixes).
+
+O bump é feito automaticamente pelo hook `post-commit` (`.githooks/`) com base na mensagem do commit.
+
+## 2. Convenção de Commits (Conventional Commits)
+
+Todos os commits devem seguir o padrão:
+
+```text
+<tipo>(<escopo>): <descrição sucinta>
+
+[corpo opcional - detalhe o motivo da mudança]
+
+[rodapé opcional - BREAKING CHANGE ou referência a issues]
+```
+
+Tipos permitidos:
+
+| Tipo | Uso | Bump |
+|---|---|---|
+| `feat:` | Nova funcionalidade | MINOR |
+| `fix:` | Correção de bug | PATCH |
+| `docs:` | Alterações na documentação | PATCH |
+| `style:` | Formatação, sem mudança lógica | PATCH |
+| `refactor:` | Refatoração sem mudar comportamento | PATCH |
+| `perf:` | Melhoria de performance | PATCH |
+| `test:` | Adição ou correção de testes | PATCH |
+| `chore:` | Dependências, configurações | PATCH |
+| `feat!:` ou `BREAKING CHANGE` no corpo | Mudança incompatível | MAJOR |
+
+Exemplo real:
+
+```text
+feat(auth): implementa login com JWT e middleware tenant
+
+- Cria endpoint POST /auth/login
+- Adiciona validação de hash SHA256
+- Gera token com tenant_id incluso
+```
+
+## 3. Rotina Obrigatória de Registros (Logging Routine)
+
+Ao encerrar uma sessão com escrita autorizada, registre em AGENTS.md a data, o objetivo, as ações, os arquivos, as verificações reais e as pendências. Referencie decisões já registradas no PRD. Em Plan, entregue o resumo no chat.
+
+Atualize CHANGELOG.md para mudanças entregues. Uma aprovação de proposta não representa uma entrega.
+
+## 4. Entrega e versionamento
+
+Siga a política do repositório e as autorizações de AGENTS.md. Revise o diff e selecione apenas arquivos da tarefa. Confirme a branch e o destino antes de enviar. Se o hook SemVer estiver ativo, confira a tag gerada antes de publicar. Evite criar outra tag para a mesma entrega.
+
+## 5. Arquitetura e qualidade
+
+Consulte os requisitos, as decisões aprovadas, as convenções e os testes disponíveis. Preserve a organização existente. Quando não houver automação, descreva a validação manual e seus limites. Documente apenas ferramentas e comandos verificados no projeto.
